@@ -1,0 +1,45 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 30,
+  "spacing": 5,
+
+  "margin-top": 5,
+  "margin-left": 8,
+  "margin-right": 8,
+
+  "modules-left": [
+    "custom/gpu"
+  ],
+
+  "modules-center": [
+    "clock"
+  ],
+
+  "modules-right": [
+    "cpu",
+    "memory"
+  ],
+
+  "custom/gpu": {
+    "exec": "nvidia-smi --query-gpu=utilization.gpu --format=csv,noheader,nounits",
+    "interval": 2,
+    "format": "GPU  {}%",
+    "tooltip": true
+  },
+
+  "clock": {
+    "format": "{:%H:%M  ·  %a, %d %b}",
+    "interval": 1
+  },
+
+  "cpu": {
+    "interval": 2,
+    "format": "CPU  {usage}%"
+  },
+
+  "memory": {
+    "interval": 2,
+    "format": "RAM  {}%"
+  }
+}
