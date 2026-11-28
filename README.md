@@ -1,0 +1,2 @@
+# dwl-dotfiles
+pretty minimal
