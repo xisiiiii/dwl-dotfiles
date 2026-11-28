@@ -2,7 +2,8 @@ REQUIREMENTS:
 fuzzel (launcher)
 swaybg (wallpaper daemon)
 foot (terminal emulator)
-waybar (bar)w
+waybar (bar)
+jetbrains nerd mono
 
 
 CONFIGS:
