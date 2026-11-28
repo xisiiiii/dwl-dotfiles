@@ -1,0 +1,8 @@
+layout: swaybg -i (path) -m fill &
+wallpaper: https://ibb.co/fYD1HZCj
+
+tut:
+cd dwl
+vim autostart.sh
+put it in
+launch with "dwl -s ~/dwl/autostart.sh"
